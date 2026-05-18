@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "Road Construction - Main Street",
+    "description": "Construction of a 2.5 km concrete road connecting the village center to the district highway. This project aims to improve connectivity and reduce travel time for villagers, especially during monsoon season when mud roads become impassable.",
+    "budget": "18,50,000",
+    "status": "Completed",
+    "progress": 100,
+    "startDate": "01 Jan 2024",
+    "endDate": "30 Apr 2024",
+    "villageName": "Hosakere Gram Panchayat",
+    "beforeImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Dirt_road_in_Karnataka.jpg/640px-Dirt_road_in_Karnataka.jpg",
+    "afterImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Concrete_road_india.jpg/640px-Concrete_road_india.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Drinking Water Pipeline Extension",
+    "description": "Extension of the existing drinking water pipeline to cover the remaining 3 wards of the village. New overhead tank of 50,000 litre capacity and distribution pipes will be laid to provide clean drinking water to approximately 450 households.",
+    "budget": "32,00,000",
+    "status": "In Progress",
+    "progress": 65,
+    "startDate": "15 Feb 2024",
+    "endDate": "31 Aug 2024",
+    "villageName": "Hosakere Gram Panchayat",
+    "beforeImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Hand_pump_in_India.jpg/480px-Hand_pump_in_India.jpg",
+    "afterImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Water_tank_india.jpg/480px-Water_tank_india.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Village School Renovation",
+    "description": "Complete renovation of the Government Primary School building including new roof, plastering, painting, and installation of new benches and blackboards. Construction of 2 new classrooms to accommodate growing student population.",
+    "budget": "12,75,000",
+    "status": "In Progress",
+    "progress": 40,
+    "startDate": "01 Mar 2024",
+    "endDate": "30 Sep 2024",
+    "villageName": "Hosakere Gram Panchayat",
+    "beforeImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Old_school_building_India.jpg/480px-Old_school_building_India.jpg",
+    "afterImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Renovated_government_school.jpg/480px-Renovated_government_school.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Community Hall Construction",
+    "description": "Construction of a multipurpose community hall with a seating capacity of 300 persons. The hall will be used for gram sabha meetings, cultural events, and as a relief shelter during natural disasters.",
+    "budget": "45,00,000",
+    "status": "Not Started",
+    "progress": 0,
+    "startDate": "01 Jul 2024",
+    "endDate": "31 Mar 2025",
+    "villageName": "Hosakere Gram Panchayat",
+    "beforeImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Empty_plot_india.jpg/480px-Empty_plot_india.jpg",
+    "afterImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Community_hall_india.jpg/480px-Community_hall_india.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Solar Street Lighting",
+    "description": "Installation of 80 solar-powered LED street lights across all main roads and internal streets of the village. Each unit is self-contained with a solar panel, battery, and smart sensor for automatic dusk-to-dawn operation.",
+    "budget": "9,60,000",
+    "status": "Completed",
+    "progress": 100,
+    "startDate": "10 Nov 2023",
+    "endDate": "28 Feb 2024",
+    "villageName": "Hosakere Gram Panchayat",
+    "beforeImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Dark_village_road.jpg/480px-Dark_village_road.jpg",
+    "afterImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Solar_street_light_india.jpg/480px-Solar_street_light_india.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Drainage & Sanitation Network",
+    "description": "Construction of underground drainage network for proper waste water management. The project covers 4.2 km of drain pipes, a small treatment unit, and 6 collection chambers.",
+    "budget": "27,30,000",
+    "status": "In Progress",
+    "progress": 25,
+    "startDate": "20 Apr 2024",
+    "endDate": "31 Dec 2024",
+    "villageName": "Hosakere Gram Panchayat",
+    "beforeImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Open_drain_india.jpg/480px-Open_drain_india.jpg",
+    "afterImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Underground_drain_construction.jpg/480px-Underground_drain_construction.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Primary Health Centre Upgrade",
+    "description": "Upgrading the existing Primary Health Centre with modern medical equipment, a new labour room, a separate children's ward, and a 24x7 pharmacy. The project also includes procurement of an ambulance for emergency services.",
+    "budget": "55,00,000",
+    "status": "Not Started",
+    "progress": 0,
+    "startDate": "01 Sep 2024",
+    "endDate": "30 Jun 2025",
+    "villageName": "Hosakere Gram Panchayat",
+    "beforeImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Old_phc_india.jpg/480px-Old_phc_india.jpg",
+    "afterImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Modern_phc_india.jpg/480px-Modern_phc_india.jpg"
+  }
+]

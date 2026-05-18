@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">Grama Suvidha</string>
+    <string name="app_tagline">Village Development Tracker</string>
+    <string name="app_logo">App Logo</string>
+    <string name="govt_label">Government of Karnataka | ಕರ್ನಾಟಕ ಸರ್ಕಾರ</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome, Citizen!</string>
+    <string name="login_subtitle">Please enter your name to continue</string>
+    <string name="hint_name">Your Name / ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="login_note">* No registration required. Your name is stored locally only.</string>
+    <string name="btn_continue">Continue →</string>
+    <string name="error_enter_name">Please enter your name</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_user">Welcome, %1$s! 👋</string>
+    <string name="welcome_default">Welcome, Citizen!</string>
+    <string name="village_default">Hosakere Gram Panchayat</string>
+    <string name="project_summary">Project Summary</string>
+    <string name="total_projects">Total\nProjects</string>
+    <string name="completed_projects">Completed\nProjects</string>
+    <string name="ongoing_projects">Ongoing\nProjects</string>
+    <string name="quick_actions">Actions</string>
+    <string name="btn_view_projects">View All Projects</string>
+    <string name="switch_to_kannada">ಕನ್ನಡ</string>
+    <string name="switch_to_english">English</string>
+    <string name="info_title">Stay Updated</string>
+    <string name="info_body">Track real-time progress of development works in your village.</string>
+
+    <!-- Project List -->
+    <string name="title_projects">All Projects</string>
+    <string name="no_projects">No projects available.\nData will load shortly.</string>
+    <string name="tap_for_details">Tap to view details</string>
+
+    <!-- Project Details -->
+    <string name="title_project_details">Project Details</string>
+    <string name="budget_label">Budget:</string>
+    <string name="budget_format">₹ %1$s</string>
+    <string name="start_date_label">Start Date:</string>
+    <string name="start_date_format">%1$s</string>
+    <string name="end_date_label">Expected Completion:</string>
+    <string name="end_date_format">%1$s</string>
+    <string name="progress_label">Progress</string>
+    <string name="before_after_title">Before / After</string>
+    <string name="before_label">Before</string>
+    <string name="after_label">After</string>
+    <string name="before_image">Before image</string>
+    <string name="after_image">After image</string>
+
+    <!-- Feedback -->
+    <string name="feedback_title">Your Feedback</string>
+    <string name="feedback_subtitle">Rate this project and share your experience</string>
+    <string name="comment_hint">Add a comment (optional)</string>
+    <string name="report_issue">Report Issue</string>
+    <string name="issue_reported">✓ Issue Reported</string>
+    <string name="btn_submit">Submit</string>
+    <string name="feedback_saved">✓ Feedback saved successfully!</string>
+    <string name="error_select_rating">Please select a rating first</string>
+</resources>

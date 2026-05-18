@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">ಗ್ರಾಮ ಸುವಿಧಾ</string>
+    <string name="app_tagline">ಗ್ರಾಮ ಅಭಿವೃದ್ಧಿ ಟ್ರ್ಯಾಕರ್</string>
+    <string name="app_logo">ಅಪ್ಲಿಕೇಶನ್ ಲೋಗೋ</string>
+    <string name="govt_label">ಕರ್ನಾಟಕ ಸರ್ಕಾರ</string>
+
+    <!-- Login -->
+    <string name="login_title">ಸ್ವಾಗತ, ನಾಗರಿಕರೇ!</string>
+    <string name="login_subtitle">ಮುಂದುವರಿಯಲು ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="hint_name">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="login_note">* ನೋಂದಣಿ ಅಗತ್ಯವಿಲ್ಲ. ನಿಮ್ಮ ಹೆಸರನ್ನು ಸ್ಥಳೀಯವಾಗಿ ಮಾತ್ರ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="btn_continue">ಮುಂದುವರಿ →</string>
+    <string name="error_enter_name">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_user">ಸ್ವಾಗತ, %1$s! 👋</string>
+    <string name="welcome_default">ಸ್ವಾಗತ, ನಾಗರಿಕರೇ!</string>
+    <string name="village_default">ಹೊಸಕೆರೆ ಗ್ರಾಮ ಪಂಚಾಯತ್</string>
+    <string name="project_summary">ಯೋಜನೆ ಸಾರಾಂಶ</string>
+    <string name="total_projects">ಒಟ್ಟು\nಯೋಜನೆಗಳು</string>
+    <string name="completed_projects">ಪೂರ್ಣಗೊಂಡ\nಯೋಜನೆಗಳು</string>
+    <string name="ongoing_projects">ಪ್ರಗತಿಯಲ್ಲಿರುವ\nಯೋಜನೆಗಳು</string>
+    <string name="quick_actions">ಕ್ರಿಯೆಗಳು</string>
+    <string name="btn_view_projects">ಎಲ್ಲಾ ಯೋಜನೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ</string>
+    <string name="switch_to_kannada">ಕನ್ನಡ</string>
+    <string name="switch_to_english">English</string>
+    <string name="info_title">ನವೀಕರಿಸಿ ಇರಿ</string>
+    <string name="info_body">ನಿಮ್ಮ ಗ್ರಾಮದ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಗಳ ಪ್ರಗತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.</string>
+
+    <!-- Project List -->
+    <string name="title_projects">ಎಲ್ಲಾ ಯೋಜನೆಗಳು</string>
+    <string name="no_projects">ಯಾವುದೇ ಯೋಜನೆಗಳು ಲಭ್ಯವಿಲ್ಲ.\nಡೇಟಾ ಶೀಘ್ರದಲ್ಲೇ ಲೋಡ್ ಆಗುತ್ತದೆ.</string>
+    <string name="tap_for_details">ವಿವರಗಳಿಗೆ ಒತ್ತಿರಿ</string>
+
+    <!-- Project Details -->
+    <string name="title_project_details">ಯೋಜನೆ ವಿವರಗಳು</string>
+    <string name="budget_label">ಬಜೆಟ್:</string>
+    <string name="budget_format">₹ %1$s</string>
+    <string name="start_date_label">ಪ್ರಾರಂಭ ದಿನಾಂಕ:</string>
+    <string name="start_date_format">%1$s</string>
+    <string name="end_date_label">ನಿರೀಕ್ಷಿತ ಪೂರ್ಣಗೊಳ್ಳುವ ದಿನಾಂಕ:</string>
+    <string name="end_date_format">%1$s</string>
+    <string name="progress_label">ಪ್ರಗತಿ</string>
+    <string name="before_after_title">ಮೊದಲು / ನಂತರ</string>
+    <string name="before_label">ಮೊದಲು</string>
+    <string name="after_label">ನಂತರ</string>
+    <string name="before_image">ಮೊದಲಿನ ಚಿತ್ರ</string>
+    <string name="after_image">ನಂತರದ ಚಿತ್ರ</string>
+
+    <!-- Feedback -->
+    <string name="feedback_title">ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆ</string>
+    <string name="feedback_subtitle">ಈ ಯೋಜನೆಯನ್ನು ರೇಟ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಅನುಭವ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="comment_hint">ಕಾಮೆಂಟ್ ಸೇರಿಸಿ (ಐಚ್ಛಿಕ)</string>
+    <string name="report_issue">ಸಮಸ್ಯೆ ವರದಿ ಮಾಡಿ</string>
+    <string name="issue_reported">✓ ಸಮಸ್ಯೆ ವರದಿಯಾಗಿದೆ</string>
+    <string name="btn_submit">ಸಲ್ಲಿಸು</string>
+    <string name="feedback_saved">✓ ಪ್ರತಿಕ್ರಿಯೆ ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ!</string>
+    <string name="error_select_rating">ದಯವಿಟ್ಟು ಮೊದಲು ರೇಟಿಂಗ್ ಆಯ್ಕೆ ಮಾಡಿ</string>
+</resources>
